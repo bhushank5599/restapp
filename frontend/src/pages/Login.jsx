@@ -25,7 +25,7 @@ function Login() {
   return (
     <div className="container mt-3">
 
-      <h2>Login Page</h2>
+      <h2>Login Page here</h2>
       <p>Your login credential are safe with us...</p>
 
       <form onSubmit={submit}>
